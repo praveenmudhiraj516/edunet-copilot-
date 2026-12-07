@@ -1,0 +1,8 @@
+Unit 2: Supervised Learning & Model Evaluation
+Supervised learning trains a model on labeled input-output pairs (X, y) to predict outcomes for unseen data. Main tasks include regression (continuous target) and classification (discrete class labels).
+
+Overfitting and Bias-Variance Tradeoff:
+Overfitting occurs when a model memorizes training noise, achieving low training error but high validation error. Regularization techniques such as L1 (Lasso) and L2 (Ridge) penalize large weights to improve generalization.
+---
+Evaluation Metrics for Classification:
+Accuracy measures overall correct predictions, but can be misleading on imbalanced datasets. Precision = TP / (TP + FP) measures how many predicted positives are truly positive. Recall = TP / (TP + FN) measures how many actual positives were captured. The F1-Score is the harmonic mean of Precision and Recall.

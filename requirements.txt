@@ -1,0 +1,11 @@
+streamlit>=1.36.0
+pandas>=2.2.0
+plotly>=5.22.0
+openpyxl>=3.1.2
+python-dotenv>=1.0.1
+pypdf>=4.2.0
+google-genai>=0.3.0
+openai>=1.35.0
+# Optional for vector embeddings (app automatically falls back to lightweight TF-IDF retrieval if not installed)
+# chromadb>=0.5.0
+# sentence-transformers>=3.0.0

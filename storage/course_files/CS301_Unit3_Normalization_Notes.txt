@@ -1,0 +1,14 @@
+Unit 3: Normalization in Relational Databases
+Normalization is the systematic process of organizing relational database tables to minimize data redundancy and eliminate insertion, update, and deletion anomalies.
+
+First Normal Form (1NF):
+A relation is in 1NF if every attribute contains only atomic (indivisible) values and each column holds values of a single domain. Repeating groups or multi-valued attributes must be split into separate rows or tables.
+
+Second Normal Form (2NF):
+A relation is in 2NF if it is already in 1NF and every non-prime attribute is fully functionally dependent on the entire primary key. Partial dependencies (where a non-key column depends on only part of a composite primary key) are removed by decomposing the table.
+---
+Third Normal Form (3NF):
+A relation is in 3NF if it is in 2NF and has no transitive dependencies. In 3NF, every non-prime attribute must depend only on the primary key and not transitively through another non-key attribute. For example, if Student_ID -> Dept_ID and Dept_ID -> Dept_Head, then Dept_Head transitively depends on Student_ID and should be moved to a separate Department table.
+
+Boyce-Codd Normal Form (BCNF):
+BCNF is a stricter version of 3NF where for every non-trivial functional dependency X -> Y, X must be a superkey of the relation.
